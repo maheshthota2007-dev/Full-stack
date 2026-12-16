@@ -1,0 +1,149 @@
+.navbar {
+  position: fixed;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+}
+
+  
+  .background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #1c1c1c;
+    overflow: hidden;
+  }
+  
+  .lines {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    width: 90vw;
+    height: 100vh;
+  }
+  
+  .line {
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    top: 0;
+    left: 50%;
+    background-color: #fff;
+    transform: rotate(45deg);
+    opacity: 0.2;
+    animation: drop 7s ease-in-out infinite alternate;
+  }
+  
+  .line:nth-child(1) {
+    margin-left: -30%;
+    animation-delay: 1s;
+  }
+  
+  .line:nth-child(3) {
+    margin-left: 30%;
+    animation-delay: 2s;
+  }
+  
+  @keyframes drop {
+    0% {
+      transform: rotate(45deg) translate(0, 0);
+    }
+    100% {
+      transform: rotate(45deg) translate(0, 100vh);
+    }
+  }
+  
+  #animated-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 5vw;
+    text-align: center;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 10px #47b8bc,
+    0 0 10px #47b8bc,
+    0 0 20px #47b8bc,
+    0 0 30px #47b8bc 
+  }
+  @keyframes animate-text {
+    0% {
+      transform: translate(-50%, -50%) scale(1);
+    }
+    50% {
+      transform: translate(-50%, -50%) scale(1.2);
+    }
+    100% {
+      transform: translate(-50%, -50%) scale(1);
+    }
+  }
+  
+  #animated-text {
+    animation: animate-text 3s ease-in-out infinite alternate;
+  }
+  
+  @keyframes separateLetters {
+    0% {
+      letter-spacing: 0;
+    }
+    50% {
+      letter-spacing: 10px;
+    }
+    100% {
+      letter-spacing: 0;
+    }
+  }
+
+  .fixed-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+  }
+  .resume{
+    position: fixed;
+    bottom: 85px;
+    right: 20px;
+    z-index: 999;
+  }
+  @media only screen  and (max-width: 687px){
+    .fixed-button {
+      position: fixed;
+      bottom: 82px;
+      right: 5px;
+      z-index: 999;
+    }
+    .resume{
+      position: fixed;
+      bottom: 120px;
+      right: 5px;
+      z-index: 999;
+    }
+  }
+  .letters{
+    border-radius: 20px;
+    backdrop-filter: blur(10px) ;
+    text-shadow: 0 0 10px #47b8bc,
+    0 0 10px #47b8bc,
+    0 0 20px #47b8bc,
+    0 0 30px #47b8bc 
+  }
+.border-arrow{
+  border: 1px solid white;
+  box-shadow: 0 0 10px #0ef, inset 0 0 20px #0ef;
+}  
+::-webkit-scrollbar{
+  width: 8px;
+  background: black;
+}
+::-webkit-scrollbar-thumb{
+  background: linear-gradient(transparent, #0ef);
+  border-radius: 20px;
+}
